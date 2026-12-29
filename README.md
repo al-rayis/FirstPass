@@ -6,7 +6,7 @@
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Local AI](https://img.shields.io/badge/AI-on--prem%20%7C%20local%20model-12A150)](#private-by-design)
 
-> **Quick links:** [Deck (PDF)](deck/FirstPass_PortSwigger.pdf) &middot; [Demo Video](https://github.com/Abdelrhman-Rayis/FirstPass/blob/main/videos/Video_Project.mp4) &middot; [Infographic](assets/AI_Contract_Triage_System.png)
+> **Quick links:** [Deck (PDF)](deck/FirstPass_PortSwigger.pdf) &middot; [Demo Video](https://github.com/al-rayis/FirstPass/blob/main/videos/Video_Project.mp4) &middot; [Infographic](assets/AI_Contract_Triage_System.png)
 
 An agentic first-pass reviewer for NDAs and customer order forms. It reads each
 contract, checks it against a playbook of standard positions, and routes it:
@@ -15,7 +15,7 @@ contract, checks it against a playbook of standard positions, and routes it:
 - 🟡 **AMBER** — known deviations. Redline already drafted; lawyer confirms.
 - 🔴 **RED** — novel or high-risk. Escalate for full human review.
 
- open source and happy for anyone to contribute to!
+Open source under the MIT licence. Contributions are welcome.
 
 ## Setup
 
